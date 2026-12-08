@@ -69,9 +69,9 @@ export default function GleamCraft() {
   return <div className="gleam relative" id="top"><Header/>
     <main className="gleam-flow flex flex-col">
       <section className="gleam-hero"><p className="tagline">Клиника «Улыбка» · Алматы</p>
-        <h1 aria-label="Лучшая стоматология в городе">
+        <h1 aria-label="Лучшая стоматология в Алмате">
           <span className="hero-line flex"><span className="hero-first">Лучшая <small>стоматология</small></span><img src={art('hero-portrait.png')} alt=""/></span>
-          <span className="hero-line flex"><img src={art('hero-brush.png')} alt=""/><span>в городе</span></span>
+          <span className="hero-line flex"><img src={art('hero-brush.png')} alt=""/><span>в Алмате</span></span>
         </h1>
         <p className="intro">На первом приёме врач покажет снимки, объяснит варианты лечения и составит план с ценами в тенге. Вы сможете выбрать подходящий вариант и удобное время.</p>
       </section>

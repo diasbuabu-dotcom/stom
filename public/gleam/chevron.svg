@@ -1,0 +1,12 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="15.3473" height="11.7575" viewBox="0 0 15.3473 11.7575" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group 603">
+<path id="Polygon 11" d="M7.67366 11.1222L1.02808 3.17874L14.3192 3.17874L7.67366 11.1222Z" fill="#12161B" stroke-width="0.815209" stroke="#F0F1F2"/>
+<g id="Polygon 12">
+<path d="M7.64483 10.5513L1.02434 2.63784L14.2653 2.63784L7.64483 10.5513Z" fill="#12161B"/>
+<mask id="stroke0_0_9" fill="white">
+<path d="M7.64483 10.5513L1.02434 2.63784L14.2653 2.63784L7.64483 10.5513Z"/>
+</mask>
+<path d="M7.64483 10.5513L1.02434 2.63784L14.2653 2.63784L7.64483 10.5513Z" stroke-width="1.63042" stroke="#12161B" mask="url(#stroke0_0_9)"/>
+</g>
+</g>
+</svg>
